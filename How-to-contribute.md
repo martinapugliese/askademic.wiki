@@ -12,9 +12,10 @@ where
 
 e.g. `fix(summarizer): fixed endless querying`, `feat(question): added ability to get paper title in input`, `docs(utils): added more logging`
 
-# PR: squash commits before merging
+# PR rules
 
-So we have a shorter history and we know what went in, this is particularly useful for release notes
+* Squash commits before merging: so we have a shorter history and we know what went in, this is particularly useful for release notes
+* Use #<issue number> in branch name, e.g. #33-fix-summariser-querying
 
 # Issue raising
 
