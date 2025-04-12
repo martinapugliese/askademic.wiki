@@ -15,7 +15,7 @@ e.g. `fix(summarizer): fixed endless querying`, `feat(question): added ability t
 # PR rules
 
 * Squash commits before merging: so we have a shorter history and we know what went in, this is particularly useful for release notes
-* Use #<issue number> in branch name, e.g. #33-fix-summariser-querying
+* Use #[issue number] in branch name, e.g. `#33-fix-summariser-querying`
 
 # Issue raising
 
