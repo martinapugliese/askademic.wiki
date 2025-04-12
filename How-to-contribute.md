@@ -18,4 +18,6 @@ So we have a shorter history and we know what went in, this is particularly usef
 
 # Issue raising
 
-Follow the issue template
+* Follow the issue template
+* Always attach a label
+* Move it in the Kanban of the project (attach a status)
