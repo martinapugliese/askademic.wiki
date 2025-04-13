@@ -6,7 +6,7 @@ No need to install the tool, just write commits with this syntax:
 type(where): details
 ```
 where
-* `type` is one of _fix_ (fix to bug/something broken), _docs_ (readme, logging, code comments), _feat_ (something new), ...
+* `type` is one of _fix_ (fix to bug/something broken), _docs_ (readme, logging, code comments), _feat_ (something new), _tests_ ...
 * `where` is where the code change applies, e.g. _summarizer_, _readme_, _orchestrator_, _utils_ etc
 * details give a summary 
 
