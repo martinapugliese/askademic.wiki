@@ -1,4 +1,4 @@
-# Question
+# Question
 
 | User request  | What to check in response |
 | ------------- | ------------- |
